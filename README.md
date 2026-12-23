@@ -125,7 +125,7 @@ Hi, I'm Royceton! Here is a little about me:
 
 ## 🔗 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin)](https://www.linkedin.com/in/royceton-yeoh-tze-jian-02a404283/)  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin)](https://www.linkedin.com/in/royceton-yeoh-tze-jian/)  
 <a href="mailto:royceton03@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
 
 ---
